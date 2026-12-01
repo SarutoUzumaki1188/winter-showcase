@@ -140,6 +140,9 @@ body{
   position: sticky;
   top: 0;
   z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
 }
 
 /* R6: Sticky header (position) */
@@ -153,10 +156,18 @@ body{
 
 
 /* F2: Nav links */
-
+.main-nav{
+  display: flex;
+  gap: 24px;
+}
 
 /* F3: Card row */
-
+.card-row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
 
 /* ==========================================================
    PART 3: GRID
